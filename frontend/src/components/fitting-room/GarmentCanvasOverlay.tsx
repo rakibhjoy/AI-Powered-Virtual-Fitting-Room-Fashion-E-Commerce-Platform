@@ -17,6 +17,7 @@ interface GarmentCanvasOverlayProps {
   showSkeleton: boolean;
   adjustments: FitAdjustments;
   fitMode?: VideoFitMode;
+  scanning?: boolean;
   active: boolean;
 }
 
@@ -36,6 +37,7 @@ export const GarmentCanvasOverlay: React.FC<GarmentCanvasOverlayProps> = ({
   showSkeleton,
   adjustments,
   fitMode = "contain",
+  scanning = false,
   active,
 }) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -48,12 +50,14 @@ export const GarmentCanvasOverlay: React.FC<GarmentCanvasOverlayProps> = ({
   const showSkeletonRef = useRef<boolean>(showSkeleton);
   const adjustmentsRef = useRef<FitAdjustments>(adjustments);
   const fitModeRef = useRef<VideoFitMode>(fitMode);
+  const scanningRef = useRef<boolean>(scanning);
 
   productRef.current = selectedProduct;
   mirroredRef.current = mirrored;
   showSkeletonRef.current = showSkeleton;
   adjustmentsRef.current = adjustments;
   fitModeRef.current = fitMode;
+  scanningRef.current = scanning;
 
   useEffect(() => {
     const src =
@@ -126,7 +130,53 @@ export const GarmentCanvasOverlay: React.FC<GarmentCanvasOverlayProps> = ({
             const project = (pt: { x: number; y: number }) =>
               projectLandmarkToScreen(pt.x, pt.y, viewport, isMirrored);
 
-            if (pose && img && img.complete && img.naturalWidth > 0) {
+            if (pose && scanningRef.current) {
+              // Animated biometric body-measurement scan visual over live tracked torso
+              const ls = project(pose.leftShoulder);
+              const rs = project(pose.rightShoulder);
+              const lh = project(pose.leftHip);
+              const rh = project(pose.rightHip);
+
+              const minX = Math.min(ls.x, rs.x, lh.x, rh.x) - 24;
+              const maxX = Math.max(ls.x, rs.x, lh.x, rh.x) + 24;
+              const minY = Math.min(ls.y, rs.y) - 24;
+              const maxY = Math.max(lh.y, rh.y) + 24;
+              const scanProgress = (Math.sin(performance.now() * 0.006) + 1) / 2;
+              const scanY = minY + (maxY - minY) * scanProgress;
+
+              ctx.save();
+              ctx.strokeStyle = "rgba(52, 211, 153, 0.85)";
+              ctx.lineWidth = 2;
+              ctx.setLineDash([6, 4]);
+              ctx.strokeRect(minX, minY, maxX - minX, maxY - minY);
+              ctx.setLineDash([]);
+
+              // Sweeping laser scan beam
+              const beam = ctx.createLinearGradient(minX, scanY - 14, minX, scanY + 14);
+              beam.addColorStop(0, "rgba(52, 211, 153, 0)");
+              beam.addColorStop(0.5, "rgba(52, 211, 153, 0.75)");
+              beam.addColorStop(1, "rgba(52, 211, 153, 0)");
+              ctx.fillStyle = beam;
+              ctx.fillRect(minX, scanY - 14, maxX - minX, 28);
+
+              // Shoulder & hip measurement callout lines
+              ctx.strokeStyle = "#34D399";
+              ctx.lineWidth = 2.5;
+              ctx.beginPath();
+              ctx.moveTo(ls.x, ls.y);
+              ctx.lineTo(rs.x, rs.y);
+              ctx.moveTo(lh.x, lh.y);
+              ctx.lineTo(rh.x, rh.y);
+              ctx.stroke();
+
+              [ls, rs, lh, rh].forEach((pt) => {
+                ctx.fillStyle = "#34D399";
+                ctx.beginPath();
+                ctx.arc(pt.x, pt.y, 5, 0, Math.PI * 2);
+                ctx.fill();
+              });
+              ctx.restore();
+            } else if (pose && img && img.complete && img.naturalWidth > 0) {
               const layer = layerCanvasRef.current!;
               if (layer.width !== targetW || layer.height !== targetH) {
                 layer.width = targetW;
@@ -156,8 +206,11 @@ export const GarmentCanvasOverlay: React.FC<GarmentCanvasOverlayProps> = ({
               const drawW = transform.width * yawScaleX;
               const drawH = transform.height;
 
-              // 1. Draw garment cleanly locked to shoulder seam & torso rotation
+              // 1. Draw solid opaque garment with soft contact shadow so it cleanly covers existing clothes
               lctx.save();
+              lctx.shadowColor = "rgba(0, 0, 0, 0.28)";
+              lctx.shadowBlur = 10;
+              lctx.shadowOffsetY = 4;
               lctx.translate(transform.centerX, transform.centerY);
               lctx.rotate(transform.rotationRad);
               lctx.drawImage(img, -drawW / 2, -drawH / 2, drawW, drawH);

@@ -55,6 +55,15 @@ export const VirtualFittingRoomPage: React.FC = () => {
   const [adjustments, setAdjustments] = useState<FitAdjustments>(DEFAULT_FIT_ADJUSTMENTS);
   const [mobilePanelOpen, setMobilePanelOpen] = useState(false);
 
+  // Automatic Body Scan -> Auto-Wear Flow:
+  // When camera starts and body is detected, scans & measures for 1.8s, then automatically wears cloth!
+  const [scanStage, setScanStage] = useState<"idle" | "scanning" | "fitted">("idle");
+  const [liveMeasureSummary, setLiveMeasureSummary] = useState<{
+    shape: string;
+    recommendedSize: string;
+    shoulderToHip: number;
+  } | null>(null);
+
   // Hybrid AI Mirror Session state (reusable body profile + per-garment cache + race guard)
   const requestSeqRef = React.useRef(0);
   const [capturedPersonBlob, setCapturedPersonBlob] = useState<Blob | null>(null);
@@ -86,6 +95,40 @@ export const VirtualFittingRoomPage: React.FC = () => {
   const mirrored = facingMode === "user";
 
   const { modelStatus, modelError, poseRef, telemetry } = usePoseLandmarker(videoRef, cameraActive);
+
+  // 1. Start body measurement scan once when camera detects the user
+  useEffect(() => {
+    if (!cameraActive) {
+      setScanStage("idle");
+      return;
+    }
+    if (scanStage === "idle" && telemetry.bodyDetected) {
+      setScanStage("scanning");
+    }
+  }, [cameraActive, telemetry.bodyDetected, scanStage]);
+
+  // 2. Complete 1.5s body measurement scan and automatically fit garment (separate effect so timer is never cancelled!)
+  useEffect(() => {
+    if (scanStage !== "scanning") return;
+    const timer = window.setTimeout(() => {
+      const pose = poseRef.current;
+      if (pose) {
+        const hipW = Math.max(
+          0.05,
+          Math.hypot(pose.leftHip.x - pose.rightHip.x, pose.leftHip.y - pose.rightHip.y)
+        );
+        const ratio = Number((pose.shoulderWidthNorm / hipW).toFixed(2));
+        const shape = ratio >= 1.2 ? "Athletic" : ratio <= 0.9 ? "Pear" : "Balanced";
+        const recSize = pose.shoulderWidthNorm > 0.34 ? "L" : pose.shoulderWidthNorm < 0.22 ? "S" : "M";
+        setLiveMeasureSummary({ shape, recommendedSize: recSize, shoulderToHip: ratio });
+        setSelectedSize((prev) =>
+          selectedProduct?.available_sizes?.includes(recSize) ? recSize : prev
+        );
+      }
+      setScanStage("fitted");
+    }, 1500);
+    return () => window.clearTimeout(timer);
+  }, [scanStage]);
 
   // Load catalog and pre-select product from ?product=<id>
   useEffect(() => {
@@ -353,7 +396,7 @@ export const VirtualFittingRoomPage: React.FC = () => {
             } ${mirrored ? "-scale-x-100" : ""}`}
           />
 
-          {/* Live Body-Tracked Garment Preview (always active on live camera before AI Mirror capture) */}
+          {/* Live Body-Tracked Garment Preview (auto-scans body for 1.8s, then auto-wears cloth over existing clothes) */}
           {cameraActive && renderMode !== "mesh_3d" && !capturedImageUrl && (
             <GarmentCanvasOverlay
               videoRef={videoRef}
@@ -363,6 +406,7 @@ export const VirtualFittingRoomPage: React.FC = () => {
               showSkeleton={showSkeleton}
               adjustments={adjustments}
               fitMode={fitMode}
+              scanning={scanStage === "scanning"}
               active={cameraActive}
             />
           )}
@@ -397,8 +441,10 @@ export const VirtualFittingRoomPage: React.FC = () => {
                     ? "Loading Pose Landmarker..."
                     : modelStatus === "error"
                     ? "Pose Model Error"
+                    : scanStage === "scanning"
+                    ? "Measuring Your Body Proportions..."
                     : telemetry.bodyDetected
-                    ? `Body Tracked · ${telemetry.fps} FPS · ${telemetry.latencyMs}ms · ${Math.round(telemetry.confidence * 100)}%`
+                    ? `Body Fitted${liveMeasureSummary ? ` · ${liveMeasureSummary.shape} (Size ${liveMeasureSummary.recommendedSize})` : ""} · ${telemetry.fps} FPS`
                     : "Step back so shoulders are visible"}
                 </span>
               </div>
@@ -428,6 +474,17 @@ export const VirtualFittingRoomPage: React.FC = () => {
           {/* Floating Camera Controls (Top-Right of Video Stage) */}
           {cameraActive && (
             <div className="absolute right-4 top-4 z-20 flex items-center gap-2">
+              {scanStage === "fitted" && (
+                <button
+                  type="button"
+                  onClick={() => setScanStage("idle")}
+                  title="Re-measure body proportions"
+                  className="rounded-full border border-emerald-400/35 bg-black/60 px-2.5 py-1.5 text-[11px] font-medium text-emerald-300 backdrop-blur-md transition hover:bg-black/80"
+                >
+                  Re-Scan
+                </button>
+              )}
+
               <button
                 type="button"
                 onClick={() => setFitMode((m) => (m === "contain" ? "cover" : "contain"))}

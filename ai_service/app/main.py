@@ -12,6 +12,7 @@ from app.config import detect_hardware_acceleration, get_settings
 from app.schemas import BodyAnalyzeResponse, GarmentProcessResponse, HealthResponse, TryOnResponse
 from app.services.body_analyzer import analyze_customer_body, get_body_profile
 from app.services.garment_processor import process_garment_image
+from app.services.job_manager import job_manager
 from app.services.quality_checker import evaluate_tryon_quality
 from app.services.tryon_engine import get_tryon_provider
 
@@ -163,6 +164,54 @@ async def run_virtual_tryon(
         _TRYON_CACHE.pop(next(iter(_TRYON_CACHE)))
     _TRYON_CACHE[cache_key] = result
 
+    return TryOnResponse(**result)
+
+
+@app.post("/ai/jobs/generate/")
+async def enqueue_tryon_job(
+    person_image: UploadFile = File(...),
+    garment_image: UploadFile = File(...),
+    garment_category: str = Form("tshirts"),
+    landmarks_json: Optional[str] = Form(None),
+    body_profile_id: Optional[str] = Form(None),
+):
+    person_bytes = await _read_validated_upload(person_image)
+    garment_bytes = await _read_validated_upload(garment_image)
+    landmarks = None
+    if landmarks_json:
+        try:
+            landmarks = json.loads(landmarks_json)
+        except json.JSONDecodeError as exc:
+            raise HTTPException(status_code=400, detail="Invalid landmarks_json payload.") from exc
+
+    return job_manager.create_job(
+        settings=settings,
+        person_bytes=person_bytes,
+        garment_bytes=garment_bytes,
+        garment_category=garment_category,
+        landmarks=landmarks,
+        body_profile_id=body_profile_id,
+    )
+
+
+@app.get("/ai/jobs/status/{job_id}/")
+async def get_tryon_job_status(job_id: str):
+    status_obj = job_manager.get_status(job_id)
+    if not status_obj:
+        raise HTTPException(status_code=404, detail="Job not found or expired.")
+    return status_obj
+
+
+@app.get("/ai/jobs/result/{job_id}/", response_model=TryOnResponse)
+async def get_tryon_job_result(job_id: str):
+    status_obj = job_manager.get_status(job_id)
+    if not status_obj:
+        raise HTTPException(status_code=404, detail="Job not found or expired.")
+    if status_obj["status"] == "failed":
+        raise HTTPException(status_code=502, detail=status_obj["error"] or "Generation failed.")
+    result = job_manager.get_result(job_id)
+    if not result:
+        raise HTTPException(status_code=202, detail=f"Job still processing: {status_obj['stage']}")
     return TryOnResponse(**result)
 
 

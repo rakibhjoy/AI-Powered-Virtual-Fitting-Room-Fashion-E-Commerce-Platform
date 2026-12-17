@@ -188,6 +188,7 @@ export async function runAiVirtualTryOn(params: {
   garmentCategory: string;
   landmarks?: Record<string, { x: number; y: number }>;
   bodyProfileId?: string;
+  onStageChange?: (stage: string) => void;
 }): Promise<AiTryOnResponse> {
   const form = new FormData();
   form.append("person_image", params.personBlob, "camera_frame.jpg");
@@ -199,9 +200,32 @@ export async function runAiVirtualTryOn(params: {
   if (params.bodyProfileId) {
     form.append("body_profile_id", params.bodyProfileId);
   }
-  const { data } = await aiClient.post("/ai/tryon/", form, {
+
+  params.onStageChange?.("Preparing garment");
+  const { data: job } = await aiClient.post("/ai/jobs/generate/", form, {
     headers: { "Content-Type": "multipart/form-data" },
   });
-  return data;
+
+  if (job.status === "completed") {
+    params.onStageChange?.("Try-on completed");
+    const { data: result } = await aiClient.get(`/ai/jobs/result/${job.job_id}/`);
+    return result;
+  }
+
+  // Poll async background job status until completed or failed
+  for (let attempt = 0; attempt < 90; attempt++) {
+    await new Promise((r) => setTimeout(r, 600));
+    const { data: st } = await aiClient.get(`/ai/jobs/status/${job.job_id}/`);
+    if (st.stage) params.onStageChange?.(st.stage);
+    if (st.status === "completed") {
+      const { data: result } = await aiClient.get(`/ai/jobs/result/${job.job_id}/`);
+      return result;
+    }
+    if (st.status === "failed") {
+      params.onStageChange?.("Generation failed");
+      throw new Error(st.error || "Generation failed");
+    }
+  }
+  throw new Error("AI try-on job timed out.");
 }
 

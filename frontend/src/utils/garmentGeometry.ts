@@ -47,9 +47,9 @@ export interface FitAdjustments {
 }
 
 export const DEFAULT_FIT_ADJUSTMENTS: FitAdjustments = {
-  scaleMultiplier: 1.0,
+  scaleMultiplier: 1.05,
   verticalOffsetPx: 0,
-  opacity: 0.97,
+  opacity: 1.0,
 };
 
 function lerp(a: number, b: number, t: number): number {

@@ -131,3 +131,28 @@ def test_garment_process_rejects_invalid_image():
     )
     assert res.status_code == 400
 
+
+def test_async_tryon_job_queue_lifecycle():
+    person = _make_person_jpg()
+    garment = _make_studio_garment_png()
+    enqueue = client.post(
+        "/ai/jobs/generate/",
+        files={
+            "person_image": ("person.jpg", person, "image/jpeg"),
+            "garment_image": ("garment.png", garment, "image/png"),
+        },
+        data={"garment_category": "tshirts"},
+    )
+    assert enqueue.status_code == 200
+    job = enqueue.json()
+    job_id = job["job_id"]
+
+    status_res = client.get(f"/ai/jobs/status/{job_id}/")
+    assert status_res.status_code == 200
+    assert status_res.json()["status"] in ("queued", "generating", "completed")
+
+    # Fetch completed result (TestClient executes background task synchronously on loop)
+    res = client.get(f"/ai/jobs/result/{job_id}/")
+    assert res.status_code == 200
+    assert res.json()["status"] == "completed"
+

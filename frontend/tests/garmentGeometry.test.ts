@@ -66,7 +66,7 @@ describe("garmentGeometry pose & landmark math", () => {
 
     const torso = computeGarmentTransform(pose, 1000, 1000, { anchor: "torso", widthScale: 1.6, heightScale: 1.4 });
     expect(torso.centerX).toBeCloseTo(500, 0);
-    expect(torso.width).toBeCloseTo(240 * 1.6, 0);
+    expect(torso.width).toBeCloseTo(240 * 1.6 * 1.05, 0);
 
     const dress = computeGarmentTransform(pose, 1000, 1000, { anchor: "full", widthScale: 1.6, heightScale: 2.0 });
     expect(dress.height).toBeGreaterThan(torso.height);

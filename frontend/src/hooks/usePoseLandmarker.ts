@@ -80,9 +80,16 @@ export function usePoseLandmarker(
       });
     }
 
+    function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T> {
+      return Promise.race([
+        promise,
+        new Promise<T>((_, reject) =>
+          window.setTimeout(() => reject(new Error("Pose model initialization timed out")), ms)
+        ),
+      ]);
+    }
+
     async function initModel() {
-      // On iOS Safari / Android mobile, CPU WASM SIMD is rock-solid and fast (~25-30 FPS)
-      // whereas WebGL GPU delegate can silently return empty landmarks on mobile GPUs.
       const preferredDelegates: Array<"CPU" | "GPU"> = isMobileBrowser()
         ? ["CPU", "GPU"]
         : ["GPU", "CPU"];
@@ -96,7 +103,7 @@ export function usePoseLandmarker(
       for (const src of sources) {
         for (const delegate of preferredDelegates) {
           try {
-            const landmarker = await createLandmarker(src.wasm, src.model, delegate);
+            const landmarker = await withTimeout(createLandmarker(src.wasm, src.model, delegate), 12000);
             if (cancelled) {
               landmarker.close();
               return;
