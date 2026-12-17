@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment & secrets
+.env
+.env.local
+frontend/certs/
+
+# Build outputs
+frontend/dist/
+frontend/playwright-report/
+frontend/test-results/
+backend/staticfiles/
+backend/db.sqlite3
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+

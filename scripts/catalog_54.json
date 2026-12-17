@@ -1,0 +1,1794 @@
+[
+  {
+    "id": 1,
+    "name": "Heather Grey Heavyweight Tee",
+    "slug": "heather-grey-heavyweight-tee",
+    "description": "300gsm combed organic cotton jersey crewneck tee with ribbed collar and structured drape.",
+    "price": "78.00",
+    "category": "tshirts",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/heather-grey-heavyweight-tee.png",
+    "garment_category": "tshirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.62,
+      "heightScale": 1.38,
+      "yOffsetRatio": -0.15
+    },
+    "colors": [
+      [
+        "Heather Grey",
+        "#B8B9BC"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Obsidian Organic Cotton Tee",
+    "slug": "obsidian-organic-cotton-tee",
+    "description": "Deep matte obsidian heavyweight cotton tee tailored for a clean architectural silhouette.",
+    "price": "82.00",
+    "category": "tshirts",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/obsidian-organic-cotton-tee.png",
+    "garment_category": "tshirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.62,
+      "heightScale": 1.38,
+      "yOffsetRatio": -0.15
+    },
+    "colors": [
+      [
+        "Obsidian",
+        "#1C1C1F"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Forest Moss Studio Tee",
+    "slug": "forest-moss-studio-tee",
+    "description": "Garment-dyed muted forest moss cotton jersey tee with reinforced shoulder seams.",
+    "price": "80.00",
+    "category": "tshirts",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/forest-moss-studio-tee.png",
+    "garment_category": "tshirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.62,
+      "heightScale": 1.38,
+      "yOffsetRatio": -0.15
+    },
+    "colors": [
+      [
+        "Forest Moss",
+        "#3E4C3F"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Midnight Navy Heavyweight Tee",
+    "slug": "midnight-navy-heavyweight-tee",
+    "description": "Rich midnight navy combed cotton crewneck tee with taped interior collar.",
+    "price": "80.00",
+    "category": "tshirts",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/midnight-navy-heavyweight-tee.png",
+    "garment_category": "tshirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.62,
+      "heightScale": 1.38,
+      "yOffsetRatio": -0.15
+    },
+    "colors": [
+      [
+        "Midnight Navy",
+        "#1E2A3A"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Espresso Rust Garment-Dyed Tee",
+    "slug": "espresso-rust-garment-dyed-tee",
+    "description": "Warm espresso rust cotton jersey tee with soft enzyme wash finish.",
+    "price": "84.00",
+    "category": "tshirts",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/espresso-rust-garment-dyed-tee.png",
+    "garment_category": "tshirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.62,
+      "heightScale": 1.38,
+      "yOffsetRatio": -0.15
+    },
+    "colors": [
+      [
+        "Espresso Rust",
+        "#5E3A34"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Alabaster Essential Studio Tee",
+    "slug": "alabaster-essential-studio-tee",
+    "description": "Soft alabaster organic cotton crewneck tee cut for relaxed minimalist layering.",
+    "price": "72.00",
+    "category": "tshirts",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/alabaster-essential-studio-tee.png",
+    "garment_category": "tshirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.56,
+      "heightScale": 1.34,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Alabaster",
+        "#EAE6DF"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Dusty Terracotta Organic Tee",
+    "slug": "dusty-terracotta-organic-tee",
+    "description": "Warm dusty terracotta combed cotton tee designed for effortless studio styling.",
+    "price": "76.00",
+    "category": "tshirts",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/dusty-terracotta-organic-tee.png",
+    "garment_category": "tshirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.56,
+      "heightScale": 1.34,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Terracotta",
+        "#B58D82"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Eucalyptus Soft Jersey Tee",
+    "slug": "eucalyptus-soft-jersey-tee",
+    "description": "Muted eucalyptus sage organic cotton tee with fine ribbed neckline.",
+    "price": "76.00",
+    "category": "tshirts",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/eucalyptus-soft-jersey-tee.png",
+    "garment_category": "tshirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.56,
+      "heightScale": 1.34,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Eucalyptus",
+        "#7A8C84"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Bordeaux Luxury Cotton Tee",
+    "slug": "bordeaux-luxury-cotton-tee",
+    "description": "Deep bordeaux combed jersey crewneck tee with subtle tonal stitching.",
+    "price": "78.00",
+    "category": "tshirts",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/bordeaux-luxury-cotton-tee.png",
+    "garment_category": "tshirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.56,
+      "heightScale": 1.34,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Bordeaux",
+        "#5C2A35"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Milan Sky Oxford Shirt",
+    "slug": "milan-sky-oxford-shirt",
+    "description": "Precision-cut Italian sky blue Oxford cotton shirt with structured collar and tonal cuffs.",
+    "price": "165.00",
+    "category": "shirts",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/milan-sky-oxford-shirt.png",
+    "garment_category": "shirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.72,
+      "heightScale": 1.46,
+      "yOffsetRatio": -0.16
+    },
+    "colors": [
+      [
+        "Sky Blue",
+        "#B9CDE2"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Crisp Alabaster Poplin Shirt",
+    "slug": "crisp-alabaster-poplin-shirt",
+    "description": "Tailored long-sleeve cotton poplin dress shirt with crisp placket and pleated back yoke.",
+    "price": "160.00",
+    "category": "shirts",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/crisp-alabaster-poplin-shirt.png",
+    "garment_category": "shirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.72,
+      "heightScale": 1.46,
+      "yOffsetRatio": -0.16
+    },
+    "colors": [
+      [
+        "Alabaster",
+        "#F0EEE9"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Slate Midnight Oxford Shirt",
+    "slug": "slate-midnight-oxford-shirt",
+    "description": "Deep slate-navy Oxford weave shirt for sharp evening and minimalist formal wear.",
+    "price": "170.00",
+    "category": "shirts",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/slate-midnight-oxford-shirt.png",
+    "garment_category": "shirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.72,
+      "heightScale": 1.46,
+      "yOffsetRatio": -0.16
+    },
+    "colors": [
+      [
+        "Slate Midnight",
+        "#242A34"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Olive Twill Atelier Shirt",
+    "slug": "olive-twill-atelier-shirt",
+    "description": "Brushed olive cotton twill button-down with single chest pocket and curved hem.",
+    "price": "168.00",
+    "category": "shirts",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/olive-twill-atelier-shirt.png",
+    "garment_category": "shirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.72,
+      "heightScale": 1.46,
+      "yOffsetRatio": -0.16
+    },
+    "colors": [
+      [
+        "Olive",
+        "#495449"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Warm Sand Linen-Blend Shirt",
+    "slug": "warm-sand-linen-blend-shirt",
+    "description": "Breathable sand cotton-linen dress shirt tailored for refined resort elegance.",
+    "price": "172.00",
+    "category": "shirts",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/warm-sand-linen-blend-shirt.png",
+    "garment_category": "shirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.72,
+      "heightScale": 1.46,
+      "yOffsetRatio": -0.16
+    },
+    "colors": [
+      [
+        "Warm Sand",
+        "#D4C6B4"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Champagne Draped Silk Blouse",
+    "slug": "champagne-draped-silk-blouse",
+    "description": "Fluid 100% mulberry silk button-up blouse with softly gathered cuffs and luminous sheen.",
+    "price": "215.00",
+    "category": "shirts",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/champagne-draped-silk-blouse.png",
+    "garment_category": "shirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.66,
+      "heightScale": 1.42,
+      "yOffsetRatio": -0.15
+    },
+    "colors": [
+      [
+        "Champagne",
+        "#EAE1D3"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Obsidian Mulberry Silk Blouse",
+    "slug": "obsidian-mulberry-silk-blouse",
+    "description": "Lustrous noir silk blouse tailored with a relaxed drape and concealed front placket.",
+    "price": "220.00",
+    "category": "shirts",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/obsidian-mulberry-silk-blouse.png",
+    "garment_category": "shirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.66,
+      "heightScale": 1.42,
+      "yOffsetRatio": -0.15
+    },
+    "colors": [
+      [
+        "Obsidian",
+        "#222024"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Eucalyptus Silk Atelier Shirt",
+    "slug": "eucalyptus-silk-atelier-shirt",
+    "description": "Muted eucalyptus green silk shirt offering an airy silhouette and delicate pointed collar.",
+    "price": "215.00",
+    "category": "shirts",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/eucalyptus-silk-atelier-shirt.png",
+    "garment_category": "shirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.66,
+      "heightScale": 1.42,
+      "yOffsetRatio": -0.15
+    },
+    "colors": [
+      [
+        "Eucalyptus",
+        "#5E716A"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Rosewood Mulberry Silk Shirt",
+    "slug": "rosewood-mulberry-silk-shirt",
+    "description": "Rich rosewood mulberry silk blouse with luminous satin drape and tailored cuffs.",
+    "price": "220.00",
+    "category": "shirts",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/rosewood-mulberry-silk-shirt.png",
+    "garment_category": "shirts",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.66,
+      "heightScale": 1.42,
+      "yOffsetRatio": -0.15
+    },
+    "colors": [
+      [
+        "Rosewood",
+        "#964955"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Rosewood Mulberry Silk Midi Dress",
+    "slug": "rosewood-mulberry-silk-midi-dress",
+    "description": "Bias-cut mulberry silk midi dress with sculpted bodice and fluid A-line movement.",
+    "price": "340.00",
+    "category": "dresses",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/rosewood-mulberry-silk-midi-dress.png",
+    "garment_category": "dresses",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.66,
+      "heightScale": 2.08,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Rosewood",
+        "#6D2835"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Emerald Satin Silk Midi Dress",
+    "slug": "emerald-satin-silk-midi-dress",
+    "description": "Deep emerald green silk midi dress with luminous drape and clean tailored waist.",
+    "price": "345.00",
+    "category": "dresses",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/emerald-satin-silk-midi-dress.png",
+    "garment_category": "dresses",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.66,
+      "heightScale": 2.08,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Emerald",
+        "#1B3B36"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Noir Evening Silk Midi Dress",
+    "slug": "noir-evening-silk-midi-dress",
+    "description": "Timeless midnight black mulberry silk midi dress designed for modern evening silhouettes.",
+    "price": "350.00",
+    "category": "dresses",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/noir-evening-silk-midi-dress.png",
+    "garment_category": "dresses",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.66,
+      "heightScale": 2.08,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Noir",
+        "#1C1C22"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Cobalt Midnight Silk Dress",
+    "slug": "cobalt-midnight-silk-dress",
+    "description": "Lustrous cobalt-navy silk midi dress with sculpted neckline and bias skirt.",
+    "price": "345.00",
+    "category": "dresses",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/cobalt-midnight-silk-dress.png",
+    "garment_category": "dresses",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.66,
+      "heightScale": 2.08,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Cobalt Midnight",
+        "#263652"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Blush Rose Silk Midi Dress",
+    "slug": "blush-rose-silk-midi-dress",
+    "description": "Soft blush rose mulberry silk dress tailored with an understated fluid silhouette.",
+    "price": "340.00",
+    "category": "dresses",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/blush-rose-silk-midi-dress.png",
+    "garment_category": "dresses",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.66,
+      "heightScale": 2.08,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Blush Rose",
+        "#C29B8E"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Silver Champagne Pleated Dress",
+    "slug": "silver-champagne-pleated-dress",
+    "description": "Sleeveless sunray-pleated satin cocktail dress with architectural waist definition.",
+    "price": "385.00",
+    "category": "dresses",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/silver-champagne-pleated-dress.png",
+    "garment_category": "dresses",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.64,
+      "heightScale": 2.05,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Silver Champagne",
+        "#D5CEC4"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Sapphire Pleated Cocktail Dress",
+    "slug": "sapphire-pleated-cocktail-dress",
+    "description": "Deep sapphire pleated satin evening dress crafted for luminous movement.",
+    "price": "390.00",
+    "category": "dresses",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/sapphire-pleated-cocktail-dress.png",
+    "garment_category": "dresses",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.64,
+      "heightScale": 2.05,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Sapphire",
+        "#1E2942"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Crimson Pleated Gala Dress",
+    "slug": "crimson-pleated-gala-dress",
+    "description": "Rich crimson pleated satin dress with tailored bodice and fluid midi hem.",
+    "price": "390.00",
+    "category": "dresses",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/crimson-pleated-gala-dress.png",
+    "garment_category": "dresses",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.64,
+      "heightScale": 2.05,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Crimson",
+        "#7A232E"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Olive Moss Pleated Satin Dress",
+    "slug": "olive-moss-pleated-satin-dress",
+    "description": "Refined olive moss pleated satin cocktail dress with fitted waist seam.",
+    "price": "385.00",
+    "category": "dresses",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/olive-moss-pleated-satin-dress.png",
+    "garment_category": "dresses",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.64,
+      "heightScale": 2.05,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Olive Moss",
+        "#2D3B32"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Obsidian Sunray Pleated Dress",
+    "slug": "obsidian-sunray-pleated-dress",
+    "description": "Architectural jet black sunray-pleated evening dress with clean midi proportions.",
+    "price": "395.00",
+    "category": "dresses",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/obsidian-sunray-pleated-dress.png",
+    "garment_category": "dresses",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.64,
+      "heightScale": 2.05,
+      "yOffsetRatio": -0.14
+    },
+    "colors": [
+      [
+        "Obsidian",
+        "#242226"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Charcoal Tailored Wool Blazer",
+    "slug": "charcoal-tailored-wool-blazer",
+    "description": "Single-breasted Italian worsted wool blazer with sharp peak lapels and horn buttons.",
+    "price": "420.00",
+    "category": "jackets",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/charcoal-tailored-wool-blazer.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.82,
+      "heightScale": 1.5,
+      "yOffsetRatio": -0.18
+    },
+    "colors": [
+      [
+        "Charcoal",
+        "#4A4B4E"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Noir Architectural Wool Blazer",
+    "slug": "noir-architectural-wool-blazer",
+    "description": "Jet black structured wool blazer with clean welt pockets and tailored shoulder line.",
+    "price": "435.00",
+    "category": "jackets",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/noir-architectural-wool-blazer.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.82,
+      "heightScale": 1.5,
+      "yOffsetRatio": -0.18
+    },
+    "colors": [
+      [
+        "Noir",
+        "#18191C"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Midnight Navy Worsted Blazer",
+    "slug": "midnight-navy-worsted-blazer",
+    "description": "Deep navy tailored blazer spun from superfine merino wool for crisp evening structure.",
+    "price": "425.00",
+    "category": "jackets",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/midnight-navy-worsted-blazer.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.82,
+      "heightScale": 1.5,
+      "yOffsetRatio": -0.18
+    },
+    "colors": [
+      [
+        "Midnight Navy",
+        "#1E2B3D"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Warm Espresso Tailored Blazer",
+    "slug": "warm-espresso-tailored-blazer",
+    "description": "Rich espresso wool-cashmere blazer featuring structured shoulders and horn buttons.",
+    "price": "430.00",
+    "category": "jackets",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/warm-espresso-tailored-blazer.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.82,
+      "heightScale": 1.5,
+      "yOffsetRatio": -0.18
+    },
+    "colors": [
+      [
+        "Espresso",
+        "#5A4B3E"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Onyx Grain Leather Biker Jacket",
+    "slug": "onyx-grain-leather-biker-jacket",
+    "description": "Full-grain lambskin leather biker jacket with brushed silver zippers and notched lapels.",
+    "price": "680.00",
+    "category": "jackets",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/onyx-grain-leather-biker-jacket.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.8,
+      "heightScale": 1.46,
+      "yOffsetRatio": -0.17
+    },
+    "colors": [
+      [
+        "Onyx Black",
+        "#1F2024"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Espresso Lambskin Moto Jacket",
+    "slug": "espresso-lambskin-moto-jacket",
+    "description": "Supple espresso brown leather moto jacket with asymmetrical hardware and quilted lining.",
+    "price": "695.00",
+    "category": "jackets",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/espresso-lambskin-moto-jacket.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.8,
+      "heightScale": 1.46,
+      "yOffsetRatio": -0.17
+    },
+    "colors": [
+      [
+        "Espresso",
+        "#4A3226"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Oxblood Heritage Leather Jacket",
+    "slug": "oxblood-heritage-leather-jacket",
+    "description": "Rich oxblood full-grain leather biker jacket finished with matte metallic snaps.",
+    "price": "710.00",
+    "category": "jackets",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/oxblood-heritage-leather-jacket.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.8,
+      "heightScale": 1.46,
+      "yOffsetRatio": -0.17
+    },
+    "colors": [
+      [
+        "Oxblood",
+        "#3A2024"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Camel Gabardine Belted Trench Coat",
+    "slug": "camel-gabardine-belted-trench-coat",
+    "description": "Double-breasted water-resistant cotton gabardine trench coat with storm flaps and belt.",
+    "price": "495.00",
+    "category": "jackets",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/camel-gabardine-belted-trench-coat.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.82,
+      "heightScale": 2.02,
+      "yOffsetRatio": -0.16
+    },
+    "colors": [
+      [
+        "Camel",
+        "#C5A888"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Noir Tailored Studio Trench Coat",
+    "slug": "noir-tailored-studio-trench-coat",
+    "description": "Architectural black gabardine trench coat with belted waist and horn buttons.",
+    "price": "510.00",
+    "category": "jackets",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/noir-tailored-studio-trench-coat.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.82,
+      "heightScale": 2.02,
+      "yOffsetRatio": -0.16
+    },
+    "colors": [
+      [
+        "Noir",
+        "#232427"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Sage Stone Belted Trench Coat",
+    "slug": "sage-stone-belted-trench-coat",
+    "description": "Muted sage stone belted trench coat offering refined all-weather tailoring.",
+    "price": "495.00",
+    "category": "jackets",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/sage-stone-belted-trench-coat.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.82,
+      "heightScale": 2.02,
+      "yOffsetRatio": -0.16
+    },
+    "colors": [
+      [
+        "Sage Stone",
+        "#5A6258"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Midnight Navy Gabardine Trench",
+    "slug": "midnight-navy-gabardine-trench",
+    "description": "Structured navy belted trench coat tailored from weatherproof Italian twill.",
+    "price": "505.00",
+    "category": "jackets",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/midnight-navy-gabardine-trench.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "full",
+      "widthScale": 1.82,
+      "heightScale": 2.02,
+      "yOffsetRatio": -0.16
+    },
+    "colors": [
+      [
+        "Midnight Navy",
+        "#283345"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Vintage Indigo Trucker Denim Jacket",
+    "slug": "vintage-indigo-trucker-denim-jacket",
+    "description": "13oz Japanese selvedge denim trucker jacket with copper shank buttons and chest flaps.",
+    "price": "230.00",
+    "category": "jackets",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/vintage-indigo-trucker-denim-jacket.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.78,
+      "heightScale": 1.44,
+      "yOffsetRatio": -0.16
+    },
+    "colors": [
+      [
+        "Vintage Indigo",
+        "#4B6584"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Washed Black Selvedge Denim Jacket",
+    "slug": "washed-black-selvedge-denim-jacket",
+    "description": "Charcoal-washed selvedge denim jacket with structured collar and contrast seams.",
+    "price": "235.00",
+    "category": "jackets",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/washed-black-selvedge-denim-jacket.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.78,
+      "heightScale": 1.44,
+      "yOffsetRatio": -0.16
+    },
+    "colors": [
+      [
+        "Washed Black",
+        "#222428"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Ecru Raw Canvas Trucker Jacket",
+    "slug": "ecru-raw-canvas-trucker-jacket",
+    "description": "Undyed ecru organic cotton twill trucker jacket with minimalist tonal hardware.",
+    "price": "235.00",
+    "category": "jackets",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/ecru-raw-canvas-trucker-jacket.png",
+    "garment_category": "jackets",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.78,
+      "heightScale": 1.44,
+      "yOffsetRatio": -0.16
+    },
+    "colors": [
+      [
+        "Ecru",
+        "#D8D2C8"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Warm Stone Loopback Pullover Hoodie",
+    "slug": "warm-stone-loopback-pullover-hoodie",
+    "description": "480gsm brushed French terry pullover hoodie with double-lined hood and kangaroo pocket.",
+    "price": "155.00",
+    "category": "hoodies",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/warm-stone-loopback-pullover-hoodie.png",
+    "garment_category": "hoodies",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.8,
+      "heightScale": 1.48,
+      "yOffsetRatio": -0.22
+    },
+    "colors": [
+      [
+        "Warm Stone",
+        "#A6A39D"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Onyx Heavyweight Studio Hoodie",
+    "slug": "onyx-heavyweight-studio-hoodie",
+    "description": "Deep black heavyweight cotton fleece hoodie with boxy drop-shoulder silhouette.",
+    "price": "158.00",
+    "category": "hoodies",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/onyx-heavyweight-studio-hoodie.png",
+    "garment_category": "hoodies",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.8,
+      "heightScale": 1.48,
+      "yOffsetRatio": -0.22
+    },
+    "colors": [
+      [
+        "Onyx",
+        "#1B1C1F"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Pine Forest Loopback Hoodie",
+    "slug": "pine-forest-loopback-hoodie",
+    "description": "Garment-dyed pine green heavyweight pullover hoodie with ribbed studio cuffs.",
+    "price": "158.00",
+    "category": "hoodies",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/pine-forest-loopback-hoodie.png",
+    "garment_category": "hoodies",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.8,
+      "heightScale": 1.48,
+      "yOffsetRatio": -0.22
+    },
+    "colors": [
+      [
+        "Pine",
+        "#3A4940"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Muted Sage Studio Hoodie",
+    "slug": "muted-sage-studio-hoodie",
+    "description": "Soft brushed sage organic cotton fleece hoodie with relaxed drape and ribbed hem.",
+    "price": "155.00",
+    "category": "hoodies",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/muted-sage-studio-hoodie.png",
+    "garment_category": "hoodies",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.78,
+      "heightScale": 1.46,
+      "yOffsetRatio": -0.22
+    },
+    "colors": [
+      [
+        "Muted Sage",
+        "#6E7F74"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Oatmeal Cashmere-Blend Hoodie",
+    "slug": "oatmeal-cashmere-blend-hoodie",
+    "description": "Warm oatmeal cotton-cashmere loopback hoodie tailored for elevated studio comfort.",
+    "price": "168.00",
+    "category": "hoodies",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/oatmeal-cashmere-blend-hoodie.png",
+    "garment_category": "hoodies",
+    "metadata": {
+      "anchor": "torso",
+      "widthScale": 1.78,
+      "heightScale": 1.46,
+      "yOffsetRatio": -0.22
+    },
+    "colors": [
+      [
+        "Oatmeal",
+        "#C8B8A6"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Heather Grey Tailored Wool Trousers",
+    "slug": "heather-grey-tailored-wool-trousers",
+    "description": "Straight-leg Italian virgin wool trousers with sharp front creases and belt loops.",
+    "price": "220.00",
+    "category": "trousers",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/heather-grey-tailored-wool-trousers.png",
+    "garment_category": "trousers",
+    "metadata": {
+      "anchor": "lower",
+      "widthScale": 1.75,
+      "heightScale": 2.15,
+      "yOffsetRatio": -0.08
+    },
+    "colors": [
+      [
+        "Heather Grey",
+        "#8E9094"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Obsidian Tailored Dress Trousers",
+    "slug": "obsidian-tailored-dress-trousers",
+    "description": "Crisp obsidian tailored wool trousers crafted for formal and smart-casual ensembles.",
+    "price": "225.00",
+    "category": "trousers",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/obsidian-tailored-dress-trousers.png",
+    "garment_category": "trousers",
+    "metadata": {
+      "anchor": "lower",
+      "widthScale": 1.75,
+      "heightScale": 2.15,
+      "yOffsetRatio": -0.08
+    },
+    "colors": [
+      [
+        "Obsidian",
+        "#1C1D20"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Espresso Pleated Wool Trousers",
+    "slug": "espresso-pleated-wool-trousers",
+    "description": "Warm espresso brown virgin wool trousers with clean drape and concealed hook closure.",
+    "price": "225.00",
+    "category": "trousers",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/espresso-pleated-wool-trousers.png",
+    "garment_category": "trousers",
+    "metadata": {
+      "anchor": "lower",
+      "widthScale": 1.75,
+      "heightScale": 2.15,
+      "yOffsetRatio": -0.08
+    },
+    "colors": [
+      [
+        "Espresso",
+        "#3E3832"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Sand Crepe Wide-Leg Trousers",
+    "slug": "sand-crepe-wide-leg-trousers",
+    "description": "High-waisted fluid wool-crepe wide-leg trousers with double front pleats.",
+    "price": "210.00",
+    "category": "trousers",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/sand-crepe-wide-leg-trousers.png",
+    "garment_category": "trousers",
+    "metadata": {
+      "anchor": "lower",
+      "widthScale": 1.78,
+      "heightScale": 2.15,
+      "yOffsetRatio": -0.08
+    },
+    "colors": [
+      [
+        "Warm Sand",
+        "#D2C5B4"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Noir High-Waisted Wide Trousers",
+    "slug": "noir-high-waisted-wide-trousers",
+    "description": "Tailored black wide-leg studio trousers with elongated silhouette and fluid drape.",
+    "price": "215.00",
+    "category": "trousers",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/noir-high-waisted-wide-trousers.png",
+    "garment_category": "trousers",
+    "metadata": {
+      "anchor": "lower",
+      "widthScale": 1.78,
+      "heightScale": 2.15,
+      "yOffsetRatio": -0.08
+    },
+    "colors": [
+      [
+        "Noir",
+        "#1E1E22"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Taupe Tailored Studio Trousers",
+    "slug": "taupe-tailored-studio-trousers",
+    "description": "Rich taupe wool-viscose wide-leg trousers designed for refined minimalist tailoring.",
+    "price": "210.00",
+    "category": "trousers",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/taupe-tailored-studio-trousers.png",
+    "garment_category": "trousers",
+    "metadata": {
+      "anchor": "lower",
+      "widthScale": 1.78,
+      "heightScale": 2.15,
+      "yOffsetRatio": -0.08
+    },
+    "colors": [
+      [
+        "Taupe",
+        "#4E463F"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Classic Indigo Selvedge Jeans",
+    "slug": "classic-indigo-selvedge-jeans",
+    "description": "Straight-leg 14oz selvedge denim jeans with natural whiskering and copper rivets.",
+    "price": "195.00",
+    "category": "trousers",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": true,
+    "is_new_arrival": true,
+    "asset": "/garments/classic-indigo-selvedge-jeans.png",
+    "garment_category": "trousers",
+    "metadata": {
+      "anchor": "lower",
+      "widthScale": 1.72,
+      "heightScale": 2.15,
+      "yOffsetRatio": -0.08
+    },
+    "colors": [
+      [
+        "Indigo",
+        "#3B5270"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Carbon Washed Selvedge Jeans",
+    "slug": "carbon-washed-selvedge-jeans",
+    "description": "Faded carbon-black five-pocket selvedge denim crafted for daily durability.",
+    "price": "198.00",
+    "category": "trousers",
+    "gender": "men",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": true,
+    "asset": "/garments/carbon-washed-selvedge-jeans.png",
+    "garment_category": "trousers",
+    "metadata": {
+      "anchor": "lower",
+      "widthScale": 1.72,
+      "heightScale": 2.15,
+      "yOffsetRatio": -0.08
+    },
+    "colors": [
+      [
+        "Carbon",
+        "#1F2024"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Light Vintage Wash Straight Jeans",
+    "slug": "light-vintage-wash-straight-jeans",
+    "description": "Soft light-wash straight-leg organic cotton jeans with clean hems.",
+    "price": "195.00",
+    "category": "trousers",
+    "gender": "women",
+    "brand": "ATELIER V",
+    "is_featured": false,
+    "is_new_arrival": false,
+    "asset": "/garments/light-vintage-wash-straight-jeans.png",
+    "garment_category": "trousers",
+    "metadata": {
+      "anchor": "lower",
+      "widthScale": 1.72,
+      "heightScale": 2.15,
+      "yOffsetRatio": -0.08
+    },
+    "colors": [
+      [
+        "Light Indigo",
+        "#7F99B4"
+      ]
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ]
+  }
+]
